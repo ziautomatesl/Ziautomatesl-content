@@ -1,5 +1,122 @@
 [
   {
+    "id": 1797392202409,
+    "negocio": "Abades Triana Restaurante",
+    "sector": "Restaurante",
+    "ciudad": "Sevilla",
+    "email": "",
+    "telefono": "954 28 64 59",
+    "web": "https://abadestriana.com/",
+    "rating": 4.3,
+    "notas": "⭐ 4.3 · Google Maps",
+    "estado": "pendiente",
+    "fecha": ""
+  },
+  {
+    "id": 1797392203247,
+    "negocio": "RESTAURANTE TURULETA TRIANA",
+    "sector": "Restaurante",
+    "ciudad": "Sevilla",
+    "email": "reservas@restauranteturuleta.com",
+    "telefono": "618 59 47 93",
+    "web": "http://www.restauranteturuleta.com/",
+    "rating": 4.8,
+    "notas": "⭐ 4.8 · Google Maps | RESTAURANTE TURULETA TRIANA: las mesas vacías de f",
+    "estado": "enviado",
+    "fecha": "16/12/26"
+  },
+  {
+    "id": 1797392204713,
+    "negocio": "La Cayetana",
+    "sector": "Restaurante",
+    "ciudad": "Sevilla",
+    "email": "",
+    "telefono": "955 92 50 98",
+    "web": "https://lacayetanadesevilla.com/",
+    "rating": 4.7,
+    "notas": "⭐ 4.7 · Google Maps",
+    "estado": "pendiente",
+    "fecha": ""
+  },
+  {
+    "id": 1797392208746,
+    "negocio": "Restaurante Yo ( menú degustación)",
+    "sector": "Restaurante",
+    "ciudad": "Sevilla",
+    "email": "",
+    "telefono": "604 95 08 77",
+    "web": "http://www.restauranteyo.com/",
+    "rating": 4.8,
+    "notas": "⭐ 4.8 · Google Maps",
+    "estado": "pendiente",
+    "fecha": ""
+  },
+  {
+    "id": 1797392209939,
+    "negocio": "Boca boca",
+    "sector": "Restaurante",
+    "ciudad": "Sevilla",
+    "email": "",
+    "telefono": "685 17 49 68",
+    "web": "https://www.covermanager.com/reservation/module_restaurant/restaurante-bocaboca/spanish",
+    "rating": 4.7,
+    "notas": "⭐ 4.7 · Google Maps",
+    "estado": "pendiente",
+    "fecha": ""
+  },
+  {
+    "id": 1797392210830,
+    "negocio": "Espacio T04",
+    "sector": "Restaurante",
+    "ciudad": "Sevilla",
+    "email": "t04@espaciot04.com",
+    "telefono": "666 86 34 51",
+    "web": "https://espaciot04.com/",
+    "rating": 4.8,
+    "notas": "⭐ 4.8 · Google Maps | Espacio T04: las mesas vacías de fin de semana cue",
+    "estado": "enviado",
+    "fecha": "16/12/26"
+  },
+  {
+    "id": 1797392216150,
+    "negocio": "Abantal",
+    "sector": "Restaurante",
+    "ciudad": "Sevilla",
+    "email": "info@abantalrestaurante.es",
+    "telefono": "954 54 00 00",
+    "web": "http://www.abantalrestaurante.es/",
+    "rating": 4.6,
+    "notas": "⭐ 4.6 · Google Maps | Abantal: las mesas vacías de fin de semana cuestan",
+    "estado": "enviado",
+    "fecha": "16/12/26"
+  },
+  {
+    "id": 1797392218111,
+    "negocio": "Restaurante Casa Ozama | Sevilla",
+    "sector": "Restaurante",
+    "ciudad": "Sevilla",
+    "email": "hola@casaozama.es",
+    "telefono": "955 51 74 05",
+    "web": "https://casaozama.es/",
+    "rating": 3.9,
+    "notas": "⭐ 3.9 · Google Maps | Restaurante Casa Ozama | Sevilla: las mesas vacías",
+    "estado": "enviado",
+    "fecha": "16/12/26"
+  },
+  {
+    "id": 1797392219446,
+    "negocio": "conTenedor | Restaurante Sevilla",
+    "sector": "Restaurante",
+    "ciudad": "Sevilla",
+    "email": "info@restaurantecontenedor.com",
+    "telefono": "954 91 63 33",
+    "web": "https://restaurantecontenedor.com/",
+    "rating": 4.5,
+    "notas": "⭐ 4.5 · Google Maps | conTenedor | Restaurante Sevilla: las mesas vacías",
+    "estado": "enviado",
+    "fecha": "16/12/26"
+  },
+  {
     "id": 1797038395402,
     "negocio": "Centro de Formación Álvaro",
     "sector": "Academia",
@@ -450,9 +567,9 @@
     "telefono": "963 62 89 83",
     "web": "http://www.campbellcollege.com/",
     "rating": 4.8,
-    "notas": "⭐ 4.8 · Google Maps",
-    "estado": "pendiente",
-    "fecha": ""
+    "notas": "⭐ 4.8 · Google Maps | Campbell College: recuperar un alumno cuesta 5x me",
+    "estado": "enviado",
+    "fecha": "16/12/26"
   },
   {
     "id": 1797038461314,
@@ -476,9 +593,9 @@
     "telefono": "653 78 21 01",
     "web": "http://www.academianovoreial.com/",
     "rating": 4.8,
-    "notas": "⭐ 4.8 · Google Maps",
-    "estado": "pendiente",
-    "fecha": ""
+    "notas": "⭐ 4.8 · Google Maps | Academia Novo Reial: recuperar un alumno cuesta 5x",
+    "estado": "enviado",
+    "fecha": "16/12/26"
   },
   {
     "id": 1797038471417,
@@ -489,9 +606,9 @@
     "telefono": "963 73 11 74",
     "web": "https://linkformacion.com/",
     "rating": 4.7,
-    "notas": "⭐ 4.7 · Google Maps",
-    "estado": "pendiente",
-    "fecha": ""
+    "notas": "⭐ 4.7 · Google Maps | Link Formación | Centro de Formación: recuperar un",
+    "estado": "enviado",
+    "fecha": "16/12/26"
   },
   {
     "id": 1797038472731,
@@ -502,9 +619,9 @@
     "telefono": "673 60 58 19",
     "web": "http://www.academia-armando.es/",
     "rating": 4.9,
-    "notas": "⭐ 4.9 · Google Maps",
-    "estado": "pendiente",
-    "fecha": ""
+    "notas": "⭐ 4.9 · Google Maps | Academia Armando: recuperar un alumno cuesta 5x me",
+    "estado": "enviado",
+    "fecha": "16/12/26"
   },
   {
     "id": 1797038476017,
@@ -515,9 +632,9 @@
     "telefono": "961 38 10 30",
     "web": "https://oposicionesvalencia.es/",
     "rating": 5,
-    "notas": "⭐ 5 · Google Maps",
-    "estado": "pendiente",
-    "fecha": ""
+    "notas": "⭐ 5 · Google Maps | Oposiciones Valencia | Academia de Oposiciones Pat",
+    "estado": "enviado",
+    "fecha": "16/12/26"
   },
   {
     "id": 1797038481452,
@@ -528,9 +645,9 @@
     "telefono": "670 24 87 93",
     "web": "http://www.understandvalencia.com/",
     "rating": 4.9,
-    "notas": "⭐ 4.9 · Google Maps",
-    "estado": "pendiente",
-    "fecha": ""
+    "notas": "⭐ 4.9 · Google Maps | Understand Valencia language school: recuperar un",
+    "estado": "enviado",
+    "fecha": "16/12/26"
   },
   {
     "id": 1797038482191,
@@ -554,9 +671,9 @@
     "telefono": "960 08 85 07",
     "web": "https://www.wallstreetenglish.es/academia-ingles/valencia/",
     "rating": 4.5,
-    "notas": "⭐ 4.5 · Google Maps",
-    "estado": "pendiente",
-    "fecha": ""
+    "notas": "⭐ 4.5 · Google Maps | Wall Street English Valencia: recuperar un alumno",
+    "estado": "enviado",
+    "fecha": "16/12/26"
   },
   {
     "id": 1797038483910,
@@ -567,9 +684,9 @@
     "telefono": "693 00 83 87",
     "web": "https://www.elcarmenglish.es/",
     "rating": 5,
-    "notas": "⭐ 5 · Google Maps",
-    "estado": "pendiente",
-    "fecha": ""
+    "notas": "⭐ 5 · Google Maps | Academia de Inglés en el Barrio del Carmen de Vale",
+    "estado": "enviado",
+    "fecha": "16/12/26"
   },
   {
     "id": 1797038484576,
@@ -671,9 +788,9 @@
     "telefono": "963 51 63 74",
     "web": "https://www.academiaados.com/",
     "rating": 3.6,
-    "notas": "⭐ 3.6 · Google Maps",
-    "estado": "pendiente",
-    "fecha": ""
+    "notas": "⭐ 3.6 · Google Maps | Academia De Estudios Ados 2005 S L: recuperar un a",
+    "estado": "enviado",
+    "fecha": "16/12/26"
   },
   {
     "id": 1797038501454,
@@ -736,9 +853,9 @@
     "telefono": "963 95 78 65",
     "web": "http://lithosestudio.com/",
     "rating": 4.9,
-    "notas": "⭐ 4.9 · Google Maps",
-    "estado": "pendiente",
-    "fecha": ""
+    "notas": "⭐ 4.9 · Google Maps | Lithos - Centro Pedagógico: recuperar un alumno cu",
+    "estado": "enviado",
+    "fecha": "16/12/26"
   },
   {
     "id": 1796952064647,
